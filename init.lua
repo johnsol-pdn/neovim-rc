@@ -63,6 +63,9 @@ vim.opt.hlsearch = true
 -- Направление поиска по нарастающей (от начала к концу)
 vim.opt.incsearch = true
 
+-- Вставка из primary и системного буфера обмена
+vim.opt.clipboard:append("unnamedplus")
+
 -- Окно подсказок команд
 vim.opt.wildmenu = true
 -- Игнорирование расширений в подсказках
