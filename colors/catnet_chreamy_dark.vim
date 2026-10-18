@@ -74,9 +74,10 @@ hi      Type                                        guifg=#ffafd7
 
 hi      Delimiter                                   guifg=#d7d7ff
 
+hi      Operator                                    guifg=#cf84bc
 hi      Special                                     guifg=#ffafff
 
-hi      Todo                               gui=bold guifg=#ffff00 guibg=none
+hi      Todo                               gui=italic guifg=#ffe599 guibg=none
 hi      Error                                                     guibg=#ff005f
 
 " === Встроенные плагины ===
