@@ -83,8 +83,8 @@ vim.opt.statusline = "%#ModeNormalColor#"
 vim.opt.statusline:append("%#StatusLineEditorMode# %{v:lua.require'justmyrc'.get_mode()} ")
 vim.opt.statusline:append("%#StatusLineBranchName# %{v:lua.require'justmyrc'.get_branch_name()} ")
 vim.opt.statusline:append("%#StatusLineFileFormat# %{&ff} ")
-vim.opt.statusline:append("%#StatusLineEmpty# %= ")
 vim.opt.statusline:append("%#StatusLineReadOnlyFlag# %r ")
+vim.opt.statusline:append("%#StatusLineEmpty# %= ")
 vim.opt.statusline:append("%#StatusLineEncoding# %{&fileencoding?&fileencoding:&encoding} ")
 vim.opt.statusline:append("%#StatusLineRuler# %v:%l (%p%%) ")
 vim.opt.statusline:append("%#StatusLineFileType# %{&ft} ")
@@ -117,7 +117,7 @@ vim.api.nvim_create_autocmd(
 local markdown_augroup = vim.api.nvim_create_augroup("Markdown", { clear = true })
 
 vim.api.nvim_create_autocmd(
-    { "BufEnter"},
+    { "BufEnter" },
     {
         pattern = "*.md",
         group = markdown_augroup,
@@ -129,7 +129,7 @@ vim.api.nvim_create_autocmd(
     })
 
 vim.api.nvim_create_autocmd(
-    { "BufLeave"},
+    { "BufLeave" },
     {
         pattern = "*.md",
         group = markdown_augroup,
